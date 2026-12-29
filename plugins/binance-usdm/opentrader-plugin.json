@@ -1,0 +1,22 @@
+{
+  "id": "binance-usdm",
+  "name": "Binance USDⓈ-M Futures",
+  "version": "1.0.0",
+  "publisher": "OpenTrader community",
+  "description": "Public market data for Binance USDT-margined perpetual futures. Symbols use the .P suffix. No API key or trading permission required.",
+  "api": 12,
+  "provides": [
+    "datafeed"
+  ],
+  "exchange": "BINANCE",
+  "runtime": {
+    "type": "process",
+    "entry": "bin/binance-usdm.exe",
+    "args": []
+  },
+  "install": [],
+  "homepage": "https://github.com/chegomax/opentrader/tree/feature/binance-usdm-futures/plugins/binance-usdm",
+  "platforms": [
+    "windows"
+  ]
+}
