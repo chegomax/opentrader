@@ -232,7 +232,7 @@ class Source:
         day[3] = min(day[3], price)
         day[4] = price
         return {
-            "ticker": app_symbol(ticker),
+            "ticker": native_symbol(ticker),
             "time": int(time.time()),
             "price": price,
             "prevClose": float(stats.get("prevClosePrice", price)),
