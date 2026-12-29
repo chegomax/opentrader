@@ -1,0 +1,16 @@
+{
+  "id": "binance-usdm",
+  "name": "Binance USDⓈ-M Futures (development)",
+  "version": "0.0.0-dev",
+  "publisher": "OpenTrader community",
+  "description": "Development manifest. Run plugin.py locally; OpenTrader writes the connection file.",
+  "api": 12,
+  "provides": [
+    "datafeed"
+  ],
+  "exchange": "BINANCE",
+  "runtime": {
+    "type": "external",
+    "connectionFile": "{localAppData}/OpenTraderPlugins/binance-usdm-dev.json"
+  }
+}
